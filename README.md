@@ -1,6 +1,6 @@
 # QRio Privacy Policy
 
-<img src="icon.png" width="200" height="200" />
+<img src="icon.png" width="300" />
 
 Your privacy is important to us. This Privacy Policy explains how QRio (“we”, “us”, or “our”) collects, uses, and safeguards your information when you use the QRio mobile application (“App”).
 
